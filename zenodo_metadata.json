@@ -1,0 +1,36 @@
+{
+  "title": "Guizhi Tang Heterogeneous Graph Learning: Data and Code",
+  "description": "Data and analysis code for a benchmarking study of heterogeneous graph learning on a curated Traditional Chinese Medicine knowledge graph of Guizhi Tang (Cinnamon Twig Decoction). The repository includes the curated graph (189 nodes, 1,322 structural edges), the leakage-free evaluation protocol (MLP, GCN, R-GCN, HetGNN with twelve reporting controls), all computed results, a literature benchmark of experimentally supported compound-disease associations, and a transfer benchmark on the public Hetionet v1.0 network.",
+  "creators": [
+    {
+      "name": "Du, Yazhou",
+      "affiliation": "Xinjiang Second Medical College, Karamay, China",
+      "orcid": ""
+    },
+    {
+      "name": "Luan, Feng",
+      "affiliation": "Xinjiang Second Medical College, Karamay, China",
+      "orcid": ""
+    }
+  ],
+  "keywords": [
+    "heterogeneous graph neural network",
+    "knowledge graph",
+    "network pharmacology",
+    "Traditional Chinese Medicine",
+    "Guizhi Tang",
+    "drug repurposing"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "upload_type": "software",
+  "publication_date": "",
+  "doi": "",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark",
+      "relation": "isAlternateIdentifier",
+      "resource_type": "software"
+    }
+  ]
+}
