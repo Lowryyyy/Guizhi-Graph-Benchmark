@@ -43,5 +43,5 @@ benchmark on the public Hetionet v1.0 network.
 - Code and data are released under the MIT License (see LICENSE).
 - Data source licences are summarised in `docs/DATA_LICENCES.md`.
 - Citation: Du, Y.; Luan, F. Guizhi Tang Heterogeneous Graph Learning - Data
-  and Code. Zenodo. DOI: <to be added after publication>.
+  and Code. Zenodo. DOI: [<to be added after publication>](https://doi.org/10.5281/zenodo.24771271).
 - Contact: Feng Luan <18699001034@163.com>; Yazhou Du <2017007062@zut.edu.cn>.
